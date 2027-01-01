@@ -1,7 +1,7 @@
 {
  "name": "PrepEaze: JEE Main and Advanced preparation",
  "short_name": "PrepEaze JEE",
- "description": "Official JEE Main (2024–2026) and JEE Advanced (2019–2026) questions with the official answers, full papers with the real timing and marking, and Physics theory with worked solutions.",
+ "description": "Official JEE Main (2022, 2024–2026) and JEE Advanced (2019–2026) questions with the official answers, full papers with the real timing and marking, and Physics theory with worked solutions.",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
